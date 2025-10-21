@@ -1,0 +1,72 @@
+{
+  "info": {
+    "name": "ReachInbox API",
+    "_postman_id": "reachinbox-sample",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "List Emails",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:4000/emails",
+          "host": [
+            "http://localhost:4000"
+          ],
+          "path": [
+            "emails"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Search Emails",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:4000/search?q=meeting",
+          "host": [
+            "http://localhost:4000"
+          ],
+          "path": [
+            "search"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "meeting"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Mark Interested",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{ \\\"id\\\": \\\"<email-id>\\\" }"
+        },
+        "url": {
+          "raw": "http://localhost:4000/mark-interested",
+          "host": [
+            "http://localhost:4000"
+          ],
+          "path": [
+            "mark-interested"
+          ]
+        }
+      }
+    }
+  ]
+}
